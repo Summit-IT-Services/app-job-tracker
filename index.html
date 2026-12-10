@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>JobTrack · demo app by Summit IT Services</title>
+<meta name="description" content="Estimates, jobs, progress photos and invoices for contractors, with a client login for every customer.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#b45309">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="JobTrack">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>:root{--bg:#f7f6f3;--surface:#fff;--ink:#141a1f;--muted:#5f6b76;--line:#e2e6ea;--accent:#b45309;--accent-deep:#92400e;--tint:color-mix(in srgb,#b45309 12%,#fff);--side:#1c1917;--accent-on-dark:#fbbf24}
+.kan{display:grid;grid-template-columns:repeat(6,minmax(200px,1fr));gap:12px;overflow-x:auto;padding-bottom:8px}
+.lane{background:#efede8;border-radius:16px;padding:10px;min-height:140px}.lh{display:flex;justify-content:space-between;align-items:center;padding:4px 4px 10px}
+.kc{display:grid;gap:3px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px;text-decoration:none;transition:transform .12s,border-color .15s}
+.kc:hover{border-color:var(--accent);transform:translateY(-2px)}.kc .amt{font-weight:800;margin-top:4px}
+.tbl{width:100%;border-collapse:collapse;margin-bottom:12px;font-size:.93rem}.tbl th,.tbl td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}.tbl th{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tbl td:nth-child(n+2),.tbl th:nth-child(n+2){text-align:right}.tbl tr.t td{font-weight:800;font-size:1.05rem;border-bottom:0}
+.steps{display:flex;gap:6px;margin:14px 0;overflow-x:auto}.steps span{flex:1;min-width:92px;font-size:.72rem;font-weight:700;color:var(--muted);border-top:4px solid var(--line);padding-top:6px}.steps span.on{border-color:var(--accent);color:var(--ink)}
+.lirow{display:grid;grid-template-columns:1fr 64px 100px;gap:6px;margin-bottom:6px}.lirow input{padding:.6em .7em;border:1.5px solid var(--line);border-radius:10px}
+@media (max-width:860px){.kan{grid-template-columns:repeat(6,78vw);scroll-snap-type:x mandatory}.lane{scroll-snap-align:start}}
+</style>
+</head>
+<body>
+<div id="app"><p style="padding:40px;font-family:system-ui">Loading JobTrack…</p></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>This app needs JavaScript turned on.</noscript>
+<script src="app.js"></script>
+<script src="core.js"></script>
+</body>
+</html>
